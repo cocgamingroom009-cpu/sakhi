@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sakhi Attires | Bespoke Ethnic Wear</title>
+    <meta name="description" content="Custom tailored ethnic wear for the modern woman." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sakhi: {
+                bg: '#f6d5dc', // Logo background pink
+                dark: '#5d6e38', // Darker olive green for text
+                light: '#8a8e59', // Logo leaf green
+                accent: '#7b5b25', // Logo brown
+                white: '#ffffff',
+                subtle: '#fdf2f6',
+              }
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+            },
+            keyframes: {
+                'loading-bar': {
+                    '0%': { transform: 'translateX(-100%)' },
+                    '100%': { transform: 'translateX(200%)' }
+                }
+            },
+            animation: {
+                'loading-bar': 'loading-bar 1.5s infinite linear',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f6d5dc;
+        color: #292524;
+      }
+      .font-serif { font-family: 'Playfair Display', serif; }
+      .font-sans { font-family: 'Lato', sans-serif; }
+      
+      /* Smooth scroll */
+      html { scroll-behavior: smooth; }
+      
+      /* Hide scrollbar for clean horizontal scroll */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
